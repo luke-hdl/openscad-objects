@@ -23,3 +23,6 @@ Netcup holder for 2-inch/"wide mouth" jars. Use it to grow hydroponic herbs. Be 
 
 ## weaving-tablet
 A tablet used for weaving belts, straps, and decorative edges. Use it with your inkle loom. Insistently use it with your rigid heddle loom. Use it how you please. 
+
+##stitching-stencil
+This is a variant of the dot-grid stencil that's meant to be sewn onto a project by its corners, then used as a stencil to place your stitches - stitching on the stencil side into a slot and on the other side between them. 
